@@ -1,7 +1,8 @@
 # Tic-Tac-Toe-Game-by-using-HTML-CSS-JavaScript
 A simple and interactive **Tic Tac Toe** game built using **HTML, CSS, and JavaScript**.
 Two players take turns marking X and O on a 3x3 grid. The game automatically detects a winner, highlights the winning combination, and detects a draw if the board fills up with no winner.
-<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/46be019a-8ff6-4f9f-b1fd-fce99b8f4656" />
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/13f25aac-d52f-42b5-8deb-17f38c08f2ae" />
+
 
 ---
 
